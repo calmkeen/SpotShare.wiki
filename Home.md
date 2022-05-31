@@ -2,7 +2,7 @@
 
 ## 목차
 - [기획서](https://github.com/calmkeen/SpotShare/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [스토리 보드]()
+- [스토리 보드](https://github.com/calmkeen/SpotShare/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C)
 - [기술서]()
 - [진척사항]()
 
